@@ -95,6 +95,13 @@
       <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1.2-4.2L16.5 4.5a2.1 2.1 0 0 1 3 3L8.2 18.8 4 20z"/><path d="M14.5 6.5l3 3"/></symbol>
       <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18.92-.26 1.9-.39 2.88-.39s1.96.13 2.88.39c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></symbol>
       <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.2"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13M10 11v6M14 11v6"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></symbol>
+      <symbol id="i-logout" viewBox="0 0 24 24"><path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4M15 8l4 4-4 4M19 12H9"/></symbol>
     </defs>
   </svg>
 
@@ -142,7 +149,7 @@
 
         <div class="hero-copy">
           <p class="hero-eyebrow reveal">
-            <span class="status-dot"></span> Open to AI/ML &amp; software engineering roles
+            <span class="status-dot"></span> <span id="heroStatusText">Open to AI/ML &amp; software engineering roles</span>
           </p>
 
           <h1 class="hero-title reveal" style="--reveal-delay: 90ms">
@@ -154,13 +161,13 @@
             <span class="role-typed"><span id="roleRotate">AI/ML Engineer</span><span class="caret" aria-hidden="true"></span></span>
           </div>
 
-          <p class="hero-lead reveal" style="--reveal-delay: 260ms">
+          <p class="hero-lead reveal" id="heroLead" style="--reveal-delay: 260ms">
             AI &amp; Machine Learning graduate from <strong>Nalla Malla Reddy Engineering College</strong>, turning ideas into practical AI systems — from CNN-powered vision models to multi-agent LLM workflows — and shipping them as fast, elegant web products.
           </p>
 
           <div class="hero-actions reveal" style="--reveal-delay: 340ms">
             <a href="#projects" class="btn btn-primary">Explore my work <svg class="icon"><use href="#i-arrow-right"/></svg></a>
-            <a href="assets/Rapolu_Ramu_Resume.pdf" download class="btn btn-ghost"><svg class="icon"><use href="#i-download"/></svg> Download Résumé</a>
+            <a href="assets/Rapolu_Ramu_Resume.pdf" download data-resume-link class="btn btn-ghost"><svg class="icon"><use href="#i-download"/></svg> Download Résumé</a>
           </div>
 
           <div class="hero-socials reveal" style="--reveal-delay: 420ms">
@@ -233,15 +240,17 @@
 
         <div class="about-grid">
           <div class="about-story reveal">
-            <p class="about-lead">
+            <p class="about-lead" id="aboutLead">
               I'm Rapolu Ramu — an AI &amp; Machine Learning graduate from <strong>Nalla Malla Reddy Engineering College, Hyderabad</strong>, with hands-on experience building Python-based machine learning and AI applications.
             </p>
+            <div class="about-paras" id="aboutParas">
             <p>
               My work spans the full journey of an AI product: data preprocessing, model training and evaluation, computer vision with CNNs, and LLM / RAG-powered multi-agent automation. I care about results you can measure — accurate models, grounded answers and workflows that genuinely save time.
             </p>
             <p>
               I'm currently seeking a fresher AI Engineer role where I can develop, evaluate and integrate practical AI solutions — and I bring a full-stack toolkit (React, FastAPI, MySQL) to put them in front of real users.
             </p>
+            </div>
 
             <dl class="facts">
               <div class="fact">
@@ -281,7 +290,7 @@
                 <div class="profile-avatar">R</div>
                 <div class="profile-id">
                   <h3>Rapolu Ramu</h3>
-                  <p>AI/ML Engineer · Python Developer</p>
+                  <p id="profileTagline">AI/ML Engineer · Python Developer</p>
                   <span class="profile-loc"><svg class="icon"><use href="#i-pin"/></svg> Hyderabad, Telangana, India</span>
                 </div>
                 <div class="profile-links">
@@ -345,7 +354,7 @@
           <p class="section-sub">The languages, frameworks and tools I use to turn data into decisions and ideas into shipped products.</p>
         </header>
 
-        <div class="skills-grid" data-stagger="55">
+        <div class="skills-grid" id="skillsGrid" data-stagger="55">
           <!-- Core stack -->
           <article class="skill-card core reveal">
             <span class="skill-icon"><svg class="icon"><use href="#i-terminal"/></svg></span>
@@ -443,7 +452,7 @@
 
         <div class="skills-foot reveal">
           <p><svg class="icon"><use href="#i-star"/></svg> Gradient icons mark my <strong>core stack</strong> — the rest is the support crew that helps me ship end to end.</p>
-          <a href="assets/Rapolu_Ramu_Resume.pdf" download class="link-arrow">Full résumé <svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+          <a href="assets/Rapolu_Ramu_Resume.pdf" download data-resume-link class="link-arrow">Full résumé <svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
         </div>
       </div>
     </section>
@@ -719,7 +728,7 @@
           <div class="contact-copy">
             <span class="eyebrow"><i>05</i> Contact</span>
             <h2 class="section-title">Let's build something <em>intelligent.</em></h2>
-            <p class="contact-lead">I'm actively looking for fresher AI/ML Engineer and Python / full-stack opportunities where I can learn fast and contribute from day one. Have a role, an internship or an idea worth prototyping? My inbox is always open.</p>
+            <p class="contact-lead" id="contactLead">I'm actively looking for fresher AI/ML Engineer and Python / full-stack opportunities where I can learn fast and contribute from day one. Have a role, an internship or an idea worth prototyping? My inbox is always open.</p>
 
             <div class="contact-list">
               <div class="contact-item">
@@ -809,7 +818,7 @@
         <a href="#journey">Journey</a>
         <a href="#contact">Contact</a>
       </nav>
-      <p class="footer-copy">© <span id="year">2026</span> Rapolu Ramu. Built with care in Hyderabad.</p>
+      <p class="footer-copy">© <span id="year">2026</span> Rapolu Ramu. Built with care in Hyderabad. <button class="admin-trigger" id="adminOpen" type="button" aria-haspopup="dialog" aria-controls="adminPanel"><svg class="icon"><use href="#i-lock"/></svg> Admin</button></p>
     </div>
   </footer>
 
@@ -822,6 +831,112 @@
     <span id="toastMsg">Copied to clipboard</span>
   </div>
 
+  <!-- ===== Admin Studio (private editor) ===== -->
+  <div class="admin-overlay" id="adminOverlay" hidden></div>
+  <aside class="admin-panel" id="adminPanel" role="dialog" aria-modal="true" aria-label="Admin Studio" aria-hidden="true">
+    <header class="admin-head">
+      <div class="admin-title">
+        <span class="admin-mark"><svg class="icon"><use href="#i-lock"/></svg></span>
+        <div>
+          <strong>Admin Studio</strong>
+          <span id="adminWho">Private editing mode</span>
+        </div>
+      </div>
+      <div class="admin-head-actions">
+        <button class="admin-icon-btn" id="adminSignOut" type="button" aria-label="Sign out of admin" title="Sign out" hidden><svg class="icon"><use href="#i-logout"/></svg></button>
+        <button class="admin-icon-btn" id="adminClose" type="button" aria-label="Close admin panel"><svg class="icon"><use href="#i-x"/></svg></button>
+      </div>
+    </header>
+
+    <div class="admin-body">
+      <section class="admin-gate" id="adminGate">
+        <span class="admin-gate-badge"><svg class="icon"><use href="#i-lock"/></svg></span>
+        <h3>Admin access only</h3>
+        <p>Unlock the studio with a GitHub <strong>fine-grained personal access token</strong> that has <em>Contents: Read and write</em> access to <code>ramrapolu007/ramrapolu007.github.io</code>. It is saved only in this browser.</p>
+        <label class="admin-field">
+          <span>GitHub token</span>
+          <input type="password" id="adminTokenInput" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
+        </label>
+        <div class="admin-gate-actions">
+          <button class="btn btn-primary btn-sm" id="adminLogin" type="button">Unlock studio</button>
+          <button class="admin-ghost" id="adminPreviewOnly" type="button">Preview edits locally</button>
+        </div>
+        <p class="admin-hint" id="adminGateMsg">Tip: GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens → Repository access: only <code>ramrapolu007.github.io</code> → Permissions → Contents: Read and write.</p>
+      </section>
+
+      <div class="admin-editor" id="adminEditor" hidden>
+        <nav class="admin-tabs" role="tablist" aria-label="Admin sections">
+          <button type="button" class="admin-tab active" data-tab="content" role="tab" aria-selected="true">Descriptions</button>
+          <button type="button" class="admin-tab" data-tab="skills" role="tab" aria-selected="false">Skills</button>
+          <button type="button" class="admin-tab" data-tab="resume" role="tab" aria-selected="false">Résumé</button>
+        </nav>
+
+        <div class="admin-pane" data-pane="content">
+          <label class="admin-field">
+            <span>Availability badge <small>hero status line</small></span>
+            <input type="text" id="edHeroStatus" maxlength="80">
+          </label>
+          <label class="admin-field">
+            <span>Hero description</span>
+            <textarea id="edHeroLead" rows="4"></textarea>
+          </label>
+          <label class="admin-field">
+            <span>About — opening paragraph</span>
+            <textarea id="edAboutLead" rows="4"></textarea>
+          </label>
+          <div class="admin-field">
+            <span>About — additional paragraphs</span>
+            <div class="admin-para-list" id="edAboutParas"></div>
+            <button type="button" class="admin-add" id="edAddPara"><svg class="icon"><use href="#i-plus"/></svg> Add paragraph</button>
+          </div>
+          <label class="admin-field">
+            <span>Profile card tagline</span>
+            <input type="text" id="edTagline" maxlength="90">
+          </label>
+          <label class="admin-field">
+            <span>Contact description</span>
+            <textarea id="edContactLead" rows="4"></textarea>
+          </label>
+          <p class="admin-note">Basic HTML is allowed for emphasis, e.g. <code>&lt;strong&gt;your college&lt;/strong&gt;</code>.</p>
+        </div>
+
+        <div class="admin-pane" data-pane="skills" hidden>
+          <div class="admin-pane-head">
+            <span class="admin-pane-title">Skills <em id="edSkillCount"></em></span>
+            <button type="button" class="btn btn-primary btn-sm" id="edAddSkill"><svg class="icon"><use href="#i-plus"/></svg> Add skill</button>
+          </div>
+          <p class="admin-note">Core skills get the gradient icon. Use the arrows to reorder.</p>
+          <div class="admin-skill-list" id="edSkillList"></div>
+        </div>
+
+        <div class="admin-pane" data-pane="resume" hidden>
+          <div class="admin-resume-card">
+            <span class="admin-resume-ico"><svg class="icon"><use href="#i-file"/></svg></span>
+            <div class="admin-resume-info">
+              <strong id="edResumeName">Rapolu_Ramu_Resume.pdf</strong>
+              <span id="edResumeMeta">Current résumé on the live site</span>
+            </div>
+            <a class="admin-resume-view" id="edResumeView" href="assets/Rapolu_Ramu_Resume.pdf" target="_blank" rel="noopener" aria-label="Open current résumé in a new tab"><svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+          </div>
+          <label class="admin-upload" for="edResumeFile">
+            <svg class="icon"><use href="#i-upload"/></svg>
+            <span><strong>Upload a new résumé</strong><small>PDF · replaces the file behind every “Download Résumé” button</small></span>
+            <input type="file" id="edResumeFile" accept="application/pdf,.pdf">
+          </label>
+          <p class="admin-note" id="edResumeNote">Choose a PDF up to ~4 MB. The new file goes live when you press “Publish to site”.</p>
+        </div>
+      </div>
+    </div>
+
+    <footer class="admin-foot" id="adminFoot" hidden>
+      <span class="admin-status" id="adminStatus">All changes saved</span>
+      <div class="admin-foot-actions">
+        <button type="button" class="admin-ghost" id="adminDiscard">Discard</button>
+        <button type="button" class="btn btn-primary btn-sm" id="adminPublish"><svg class="icon"><use href="#i-upload"/></svg> <span id="adminPublishLabel">Publish to site</span></button>
+      </div>
+    </footer>
+  </aside>
+
   <noscript>
     <style>
       .reveal { opacity: 1 !important; transform: none !important; }
@@ -831,5 +946,6 @@
   </noscript>
 
   <script src="js/main.js"></script>
+  <script src="js/admin.js"></script>
 </body>
 </html>
