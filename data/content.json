@@ -1,6 +1,6 @@
 {
   "hero": {
-    "status": "Open to AI/ML &amp; software engineering roles · live test",
+    "status": "Open to AI/ML &amp; software engineering roles",
     "lead": "AI &amp; Machine Learning graduate from <strong>Nalla Malla Reddy Engineering College</strong>, turning ideas into practical AI systems — from CNN-powered vision models to multi-agent LLM workflows — and shipping them as fast, elegant web products."
   },
   "about": {
@@ -18,116 +18,26 @@
     "path": "assets/Rapolu_Ramu_Resume.pdf",
     "filename": "Rapolu_Ramu_Resume.pdf",
     "updated": "2026-12-23",
-    "v": "1798020194771"
+    "v": "1"
   },
   "skills": [
-    {
-      "name": "Python",
-      "desc": "Core language for ML pipelines, automation and backend APIs.",
-      "icon": "terminal",
-      "core": true
-    },
-    {
-      "name": "AI / Machine Learning",
-      "desc": "Model training, evaluation and end-to-end intelligent systems.",
-      "icon": "chip",
-      "core": true
-    },
-    {
-      "name": "Statistics",
-      "desc": "Probability, inference and data-driven decision making.",
-      "icon": "chart",
-      "core": true
-    },
-    {
-      "name": "MySQL",
-      "desc": "Relational database design, storage and structured querying.",
-      "icon": "db",
-      "core": true
-    },
-    {
-      "name": "HTML",
-      "desc": "Semantic, accessible and well-structured web pages.",
-      "icon": "code",
-      "core": true
-    },
-    {
-      "name": "CSS",
-      "desc": "Responsive layouts, animation and polished modern interfaces.",
-      "icon": "layers",
-      "core": true
-    },
-    {
-      "name": "JavaScript",
-      "desc": "Interactive, dynamic behaviour for modern web experiences.",
-      "icon": "braces",
-      "core": true
-    },
-    {
-      "name": "ReactJS",
-      "desc": "Component-driven front-end applications with reusable UI.",
-      "icon": "atom",
-      "core": true
-    },
-    {
-      "name": "FastAPI",
-      "desc": "Fast, typed REST APIs that serve models and data to the web.",
-      "icon": "bolt",
-      "core": true
-    },
-    {
-      "name": "SQL",
-      "desc": "Joins, aggregations and query optimisation for real datasets.",
-      "icon": "table",
-      "core": false
-    },
-    {
-      "name": "Scikit-learn",
-      "desc": "Classical ML models, pipelines and evaluation metrics.",
-      "icon": "scatter",
-      "core": false
-    },
-    {
-      "name": "TensorFlow / Keras",
-      "desc": "Deep learning and CNN architectures for vision tasks.",
-      "icon": "neural",
-      "core": false
-    },
-    {
-      "name": "NumPy & Pandas",
-      "desc": "Numerical computing, data cleaning and analysis.",
-      "icon": "matrix",
-      "core": false
-    },
-    {
-      "name": "OpenCV",
-      "desc": "Image processing and real-time computer vision.",
-      "icon": "eye",
-      "core": false
-    },
-    {
-      "name": "LLMs & RAG",
-      "desc": "Retrieval-augmented generation for grounded, faithful answers.",
-      "icon": "sparkles",
-      "core": false
-    },
-    {
-      "name": "LangChain & Agents",
-      "desc": "Multi-agent orchestration, tools and vector databases.",
-      "icon": "link",
-      "core": false
-    },
-    {
-      "name": "Streamlit",
-      "desc": "Rapid data apps and interactive AI dashboards.",
-      "icon": "window",
-      "core": false
-    },
-    {
-      "name": "Git & GitHub",
-      "desc": "Version control, branching and collaborative delivery.",
-      "icon": "git",
-      "core": false
-    }
+    { "name": "Python", "desc": "Core language for ML pipelines, automation and backend APIs.", "icon": "terminal", "core": true },
+    { "name": "AI / Machine Learning", "desc": "Model training, evaluation and end-to-end intelligent systems.", "icon": "chip", "core": true },
+    { "name": "Statistics", "desc": "Probability, inference and data-driven decision making.", "icon": "chart", "core": true },
+    { "name": "MySQL", "desc": "Relational database design, storage and structured querying.", "icon": "db", "core": true },
+    { "name": "HTML", "desc": "Semantic, accessible and well-structured web pages.", "icon": "code", "core": true },
+    { "name": "CSS", "desc": "Responsive layouts, animation and polished modern interfaces.", "icon": "layers", "core": true },
+    { "name": "JavaScript", "desc": "Interactive, dynamic behaviour for modern web experiences.", "icon": "braces", "core": true },
+    { "name": "ReactJS", "desc": "Component-driven front-end applications with reusable UI.", "icon": "atom", "core": true },
+    { "name": "FastAPI", "desc": "Fast, typed REST APIs that serve models and data to the web.", "icon": "bolt", "core": true },
+    { "name": "SQL", "desc": "Joins, aggregations and query optimisation for real datasets.", "icon": "table", "core": false },
+    { "name": "Scikit-learn", "desc": "Classical ML models, pipelines and evaluation metrics.", "icon": "scatter", "core": false },
+    { "name": "TensorFlow / Keras", "desc": "Deep learning and CNN architectures for vision tasks.", "icon": "neural", "core": false },
+    { "name": "NumPy & Pandas", "desc": "Numerical computing, data cleaning and analysis.", "icon": "matrix", "core": false },
+    { "name": "OpenCV", "desc": "Image processing and real-time computer vision.", "icon": "eye", "core": false },
+    { "name": "LLMs & RAG", "desc": "Retrieval-augmented generation for grounded, faithful answers.", "icon": "sparkles", "core": false },
+    { "name": "LangChain & Agents", "desc": "Multi-agent orchestration, tools and vector databases.", "icon": "link", "core": false },
+    { "name": "Streamlit", "desc": "Rapid data apps and interactive AI dashboards.", "icon": "window", "core": false },
+    { "name": "Git & GitHub", "desc": "Version control, branching and collaborative delivery.", "icon": "git", "core": false }
   ]
 }
