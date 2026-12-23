@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rapolu Ramu — AI/ML Engineer &amp; Python Developer</title>
+  <meta name="description" content="Portfolio of Rapolu Ramu — AI/ML Engineer and Python developer from Nalla Malla Reddy Engineering College, Hyderabad. Building machine learning, computer vision and agentic AI applications.">
+  <meta name="theme-color" content="#05060b">
+  <meta property="og:title" content="Rapolu Ramu — AI/ML Engineer &amp; Python Developer">
+  <meta property="og:description" content="AI/ML graduate building practical AI systems — from CNN vision models to multi-agent LLM workflows — and shipping them as fast, elegant web products.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ramrapolu007.github.io/">
+  <meta property="og:image" content="https://ramrapolu007.github.io/assets/hero-visual.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rapolu Ramu — AI/ML Engineer &amp; Python Developer">
+  <meta name="twitter:description" content="AI/ML graduate building practical AI systems — from CNN vision models to multi-agent LLM workflows — and shipping them as fast, elegant web products.">
+  <meta name="twitter:image" content="https://ramrapolu007.github.io/assets/hero-visual.jpg">
+  <link rel="canonical" href="https://ramrapolu007.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/hero-visual.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rapolu Ramu",
+    "jobTitle": "AI/ML Engineer",
+    "email": "mailto:ramsunny2004@gmail.com",
+    "telephone": "+91-7671057283",
+    "url": "https://ramrapolu007.github.io/",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Nalla Malla Reddy Engineering College" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Hyderabad", "addressRegion": "Telangana", "addressCountry": "IN" },
+    "knowsAbout": ["Python", "Machine Learning", "Artificial Intelligence", "Statistics", "MySQL", "HTML", "CSS", "JavaScript", "ReactJS", "FastAPI"],
+    "sameAs": ["https://github.com/ramrapolu007", "https://www.linkedin.com/in/rapolu-ramu-3029b2323/"]
+  }
+  </script>
+</head>
+<body>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-mark">R</div>
+      <div class="preloader-name">Rapolu <em>Ramu</em></div>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- ===== SVG Icon Sprite ===== -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-terminal" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></symbol>
+      <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 20h18"/><rect x="5" y="11" width="3.2" height="6" rx="1"/><rect x="10.4" y="6" width="3.2" height="11" rx="1"/><rect x="15.8" y="9" width="3.2" height="8" rx="1"/></symbol>
+      <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v6.5c0 1.6 3.4 2.8 7.5 2.8s7.5-1.2 7.5-2.8V5.5"/><path d="M4.5 12v6.5c0 1.6 3.4 2.8 7.5 2.8s7.5-1.2 7.5-2.8V12"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><polyline points="8 6 2 12 8 18"/><polyline points="16 6 22 12 16 18"/><line x1="13.5" y1="4" x2="10.5" y2="20"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><polygon points="12 3 3 8 12 13 21 8 12 3"/><polyline points="3 12.5 12 17.5 21 12.5"/><polyline points="3 17 12 22 21 17"/></symbol>
+      <symbol id="i-braces" viewBox="0 0 24 24"><path d="M8 3H7a2 2 0 0 0-2 2v4.5a2 2 0 0 1-2 2 2 2 0 0 1 2 2V18a2 2 0 0 0 2 2h1"/><path d="M16 3h1a2 2 0 0 1 2 2v4.5a2 2 0 0 0 2 2 2 2 0 0 0-2 2V18a2 2 0 0 1-2 2h-1"/></symbol>
+      <symbol id="i-atom" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1.4"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(-30 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(90 12 12)"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3.5 13.5H11L10 22l10.5-12H13l0-8z"/></symbol>
+      <symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M3 14.5h18M9 4v16"/></symbol>
+      <symbol id="i-scatter" viewBox="0 0 24 24"><path d="M4 4v16h16"/><circle cx="8" cy="15.5" r="1.1"/><circle cx="11.5" cy="13" r="1.1"/><circle cx="14.5" cy="14" r="1.1"/><circle cx="17.5" cy="8.5" r="1.1"/><path d="M7.5 16.5 11 13l3.5 1 4-5"/></symbol>
+      <symbol id="i-neural" viewBox="0 0 24 24"><circle cx="5" cy="6" r="1.8"/><circle cx="5" cy="12" r="1.8"/><circle cx="5" cy="18" r="1.8"/><circle cx="12" cy="9" r="1.8"/><circle cx="12" cy="15" r="1.8"/><circle cx="19" cy="12" r="1.8"/><path d="M6.7 6.9 10.3 8.3M6.7 11.4 10.3 9.7M6.7 12.6l3.6 1.7M6.7 17.1l3.6-1.4M13.7 10.1l3.6 1.3M13.7 13.9l3.6-1.3"/></symbol>
+      <symbol id="i-matrix" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M9.2 3.5v17M14.8 3.5v17M3.5 9.2h17M3.5 14.8h17"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+      <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9L11 3z"/><path d="M19 14.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9.9-2.1z"/></symbol>
+      <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13.5a5 5 0 0 0 7.1 0l2-2a5 5 0 0 0-7.1-7.1l-1.1 1.1"/><path d="M14 10.5a5 5 0 0 0-7.1 0l-2 2A5 5 0 0 0 12 19.6l1.1-1.1"/></symbol>
+      <symbol id="i-window" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></symbol>
+      <symbol id="i-git" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 8.5v7M18 10.5c0 4-6 3.2-9.5 4.5"/></symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v16M5 13l7 7 7-7"/></symbol>
+      <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 20V4M5 11l7-7 7 7"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7.5 12 13l8.5-5.5"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h3.5l1.5 5-2.2 1.5a12 12 0 0 0 6.7 6.7L16 14l5 1.5V19a2 2 0 0 1-2.2 2A16 16 0 0 1 3 5.2 2 2 0 0 1 5 3z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.7 7-11.5A7 7 0 0 0 5 9.5C5 15.3 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5.5 5.5L20 7"/></symbol>
+      <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></symbol>
+      <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 12.5h18"/></symbol>
+      <symbol id="i-grad" viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5 2.5 9z"/><path d="M6.5 11.5V16c0 1.6 2.5 3 5.5 3s5.5-1.4 5.5-3v-4.5"/><path d="M21.5 9v5"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5 21 3z"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2c.8 5.5 4.5 9.2 10 10-5.5.8-9.2 4.5-10 10-.8-5.5-4.5-9.2-10-10 5.5-.8 9.2-4.5 10-10z"/></symbol>
+      <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3.5"/><path d="M12 8V4.5M9 4.5h6M2 13.5h2M20 13.5h2"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6L12 3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+      <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1.2-4.2L16.5 4.5a2.1 2.1 0 0 1 3 3L8.2 18.8 4 20z"/><path d="M14.5 6.5l3 3"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18.92-.26 1.9-.39 2.88-.39s1.96.13 2.88.39c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ===== Ambient Background ===== -->
+  <div class="bg-decor" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+    <span class="bg-grid"></span>
+    <span class="bg-noise"></span>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#home" class="brand" aria-label="Rapolu Ramu — home">
+        <span class="brand-mark">R</span>
+        <span class="brand-text">Rapolu <em>Ramu</em></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#journey" class="nav-link">Journey</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Let's talk <svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home">
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+
+        <div class="hero-copy">
+          <p class="hero-eyebrow reveal">
+            <span class="status-dot"></span> Open to AI/ML &amp; software engineering roles
+          </p>
+
+          <h1 class="hero-title reveal" style="--reveal-delay: 90ms">
+            <span class="line">Rapolu</span>
+            <span class="line line-accent">Ramu</span>
+          </h1>
+
+          <div class="hero-role reveal" style="--reveal-delay: 180ms">
+            <span class="role-typed"><span id="roleRotate">AI/ML Engineer</span><span class="caret" aria-hidden="true"></span></span>
+          </div>
+
+          <p class="hero-lead reveal" style="--reveal-delay: 260ms">
+            AI &amp; Machine Learning graduate from <strong>Nalla Malla Reddy Engineering College</strong>, turning ideas into practical AI systems — from CNN-powered vision models to multi-agent LLM workflows — and shipping them as fast, elegant web products.
+          </p>
+
+          <div class="hero-actions reveal" style="--reveal-delay: 340ms">
+            <a href="#projects" class="btn btn-primary">Explore my work <svg class="icon"><use href="#i-arrow-right"/></svg></a>
+            <a href="assets/Rapolu_Ramu_Resume.pdf" download class="btn btn-ghost"><svg class="icon"><use href="#i-download"/></svg> Download Résumé</a>
+          </div>
+
+          <div class="hero-socials reveal" style="--reveal-delay: 420ms">
+            <a class="social-pill" href="https://github.com/ramrapolu007" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile — ramrapolu007">
+              <svg class="icon fill"><use href="#i-github"/></svg>
+              <span><small>GitHub</small><strong>@ramrapolu007</strong></span>
+            </a>
+            <a class="social-pill linkedin" href="https://www.linkedin.com/in/rapolu-ramu-3029b2323/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile — Rapolu Ramu">
+              <svg class="icon fill"><use href="#i-linkedin"/></svg>
+              <span><small>LinkedIn</small><strong>Rapolu Ramu</strong></span>
+            </a>
+          </div>
+
+          <ul class="hero-meta reveal" style="--reveal-delay: 500ms">
+            <li><a href="mailto:ramsunny2004@gmail.com"><svg class="icon"><use href="#i-mail"/></svg>ramsunny2004@gmail.com</a></li>
+            <li><a href="tel:+917671057283"><svg class="icon"><use href="#i-phone"/></svg>+91 76710 57283</a></li>
+            <li><span><svg class="icon"><use href="#i-pin"/></svg>Hyderabad, India</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" style="--reveal-delay: 250ms">
+          <div class="orb-float" id="orbFloat">
+          <div class="orb-frame" id="orbFrame">
+            <div class="orb-ring" aria-hidden="true"></div>
+            <img src="assets/hero-visual.jpg" alt="Glowing neural network sphere wrapped in violet and cyan light trails" width="1024" height="1024" fetchpriority="high">
+            <div class="orb-sheen" aria-hidden="true"></div>
+            <div class="float-chip chip-a">
+              <strong>95%</strong>
+              <span>Task success rate</span>
+            </div>
+            <div class="float-chip chip-b">
+              <strong>8</strong>
+              <span>AI agents orchestrated</span>
+            </div>
+            <div class="float-chip chip-c">
+              <strong>8.3</strong>
+              <span>CGPA · B.E. AI &amp; ML</span>
+            </div>
+          </div>
+          </div>
+        </div>
+
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+        <span class="mouse"><i></i></span>
+        <span>Scroll to explore</span>
+      </a>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Python</span><i>✦</i><span>AI / ML</span><i>✦</i><span>Statistics</span><i>✦</i><span>MySQL</span><i>✦</i><span>FastAPI</span><i>✦</i><span>ReactJS</span><i>✦</i><span>JavaScript</span><i>✦</i><span>HTML</span><i>✦</i><span>CSS</span><i>✦</i><span>LangChain</span><i>✦</i><span>TensorFlow / Keras</span><i>✦</i><span>OpenCV</span><i>✦</i><span>RAG</span><i>✦</i><span>Streamlit</span><i>✦</i>
+        </div>
+        <div class="marquee-group">
+          <span>Python</span><i>✦</i><span>AI / ML</span><i>✦</i><span>Statistics</span><i>✦</i><span>MySQL</span><i>✦</i><span>FastAPI</span><i>✦</i><span>ReactJS</span><i>✦</i><span>JavaScript</span><i>✦</i><span>HTML</span><i>✦</i><span>CSS</span><i>✦</i><span>LangChain</span><i>✦</i><span>TensorFlow / Keras</span><i>✦</i><span>OpenCV</span><i>✦</i><span>RAG</span><i>✦</i><span>Streamlit</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow"><i>01</i> About me</span>
+          <h2 class="section-title">Engineer by craft, <em>curious</em> by nature.</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-story reveal">
+            <p class="about-lead">
+              I'm Rapolu Ramu — an AI &amp; Machine Learning graduate from <strong>Nalla Malla Reddy Engineering College, Hyderabad</strong>, with hands-on experience building Python-based machine learning and AI applications.
+            </p>
+            <p>
+              My work spans the full journey of an AI product: data preprocessing, model training and evaluation, computer vision with CNNs, and LLM / RAG-powered multi-agent automation. I care about results you can measure — accurate models, grounded answers and workflows that genuinely save time.
+            </p>
+            <p>
+              I'm currently seeking a fresher AI Engineer role where I can develop, evaluate and integrate practical AI solutions — and I bring a full-stack toolkit (React, FastAPI, MySQL) to put them in front of real users.
+            </p>
+
+            <dl class="facts">
+              <div class="fact">
+                <dt>Full name</dt>
+                <dd>Rapolu Ramu</dd>
+              </div>
+              <div class="fact">
+                <dt>Location</dt>
+                <dd>Hyderabad, Telangana</dd>
+              </div>
+              <div class="fact">
+                <dt>Degree</dt>
+                <dd>B.E. — AI &amp; Machine Learning</dd>
+              </div>
+              <div class="fact">
+                <dt>College</dt>
+                <dd>Nalla Malla Reddy Engineering College</dd>
+              </div>
+              <div class="fact">
+                <dt>Email</dt>
+                <dd><a href="mailto:ramsunny2004@gmail.com">ramsunny2004@gmail.com</a></dd>
+              </div>
+              <div class="fact">
+                <dt>Phone</dt>
+                <dd><a href="tel:+917671057283">+91 76710 57283</a></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="about-side">
+            <div class="profile-card reveal">
+              <div class="profile-banner">
+                <img src="assets/profile-banner.jpg" alt="" width="1536" height="1024" loading="lazy">
+                <span class="profile-status"><i class="status-dot"></i> Open to work</span>
+              </div>
+              <div class="profile-body">
+                <div class="profile-avatar">R</div>
+                <div class="profile-id">
+                  <h3>Rapolu Ramu</h3>
+                  <p>AI/ML Engineer · Python Developer</p>
+                  <span class="profile-loc"><svg class="icon"><use href="#i-pin"/></svg> Hyderabad, Telangana, India</span>
+                </div>
+                <div class="profile-links">
+                  <a class="profile-link" href="https://github.com/ramrapolu007" target="_blank" rel="noopener noreferrer" aria-label="GitHub — ramrapolu007"><svg class="icon fill"><use href="#i-github"/></svg>GitHub</a>
+                  <a class="profile-link linkedin" href="https://www.linkedin.com/in/rapolu-ramu-3029b2323/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn — Rapolu Ramu"><svg class="icon fill"><use href="#i-linkedin"/></svg>LinkedIn</a>
+                  <a class="profile-link" href="mailto:ramsunny2004@gmail.com"><svg class="icon"><use href="#i-mail"/></svg>Email</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="stat-grid" data-stagger="90">
+              <div class="stat-card reveal">
+                <div class="stat-num"><span data-count="8.3" data-decimals="1">0</span><small>/10</small></div>
+                <p>CGPA in B.E. AI &amp; Machine Learning</p>
+              </div>
+              <div class="stat-card reveal">
+                <div class="stat-num"><span data-count="2">0</span></div>
+                <p>Flagship AI projects shipped</p>
+              </div>
+              <div class="stat-card reveal">
+                <div class="stat-num"><span data-count="3">0</span></div>
+                <p>Internships &amp; training programs</p>
+              </div>
+              <div class="stat-card reveal">
+                <div class="stat-num"><span data-count="95">0</span><small>%</small></div>
+                <p>Peak automation task success rate</p>
+              </div>
+            </div>
+
+            <div class="focus-card reveal" style="--reveal-delay: 220ms">
+              <h3>What I focus on</h3>
+              <ul>
+                <li>
+                  <span class="focus-ico"><svg class="icon"><use href="#i-chart"/></svg></span>
+                  <div><strong>Machine Learning</strong><span>Model training, evaluation &amp; data preprocessing</span></div>
+                </li>
+                <li>
+                  <span class="focus-ico"><svg class="icon"><use href="#i-eye"/></svg></span>
+                  <div><strong>Computer Vision</strong><span>CNNs, OpenCV &amp; real-time recognition</span></div>
+                </li>
+                <li>
+                  <span class="focus-ico"><svg class="icon"><use href="#i-sparkles"/></svg></span>
+                  <div><strong>Generative AI</strong><span>LLMs, RAG &amp; multi-agent automation</span></div>
+                </li>
+                <li>
+                  <span class="focus-ico"><svg class="icon"><use href="#i-code"/></svg></span>
+                  <div><strong>Web Products</strong><span>React front-ends &amp; FastAPI services</span></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== Skills ===== -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow"><i>02</i> Technical Skills</span>
+          <h2 class="section-title">My technical <em>arsenal.</em></h2>
+          <p class="section-sub">The languages, frameworks and tools I use to turn data into decisions and ideas into shipped products.</p>
+        </header>
+
+        <div class="skills-grid" data-stagger="55">
+          <!-- Core stack -->
+          <article class="skill-card core reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-terminal"/></svg></span>
+            <h3>Python</h3>
+            <p>Core language for ML pipelines, automation and backend APIs.</p>
+          </article>
+          <article class="skill-card core reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-chip"/></svg></span>
+            <h3>AI / Machine Learning</h3>
+            <p>Model training, evaluation and end-to-end intelligent systems.</p>
+          </article>
+          <article class="skill-card core reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-chart"/></svg></span>
+            <h3>Statistics</h3>
+            <p>Probability, inference and data-driven decision making.</p>
+          </article>
+          <article class="skill-card core reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-db"/></svg></span>
+            <h3>MySQL</h3>
+            <p>Relational database design, storage and structured querying.</p>
+          </article>
+          <article class="skill-card core reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-code"/></svg></span>
+            <h3>HTML</h3>
+            <p>Semantic, accessible and well-structured web pages.</p>
+          </article>
+          <article class="skill-card core reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-layers"/></svg></span>
+            <h3>CSS</h3>
+            <p>Responsive layouts, animation and polished modern interfaces.</p>
+          </article>
+          <article class="skill-card core reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-braces"/></svg></span>
+            <h3>JavaScript</h3>
+            <p>Interactive, dynamic behaviour for modern web experiences.</p>
+          </article>
+          <article class="skill-card core reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-atom"/></svg></span>
+            <h3>ReactJS</h3>
+            <p>Component-driven front-end applications with reusable UI.</p>
+          </article>
+          <article class="skill-card core reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-bolt"/></svg></span>
+            <h3>FastAPI</h3>
+            <p>Fast, typed REST APIs that serve models and data to the web.</p>
+          </article>
+
+          <!-- Supporting stack -->
+          <article class="skill-card reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-table"/></svg></span>
+            <h3>SQL</h3>
+            <p>Joins, aggregations and query optimisation for real datasets.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-scatter"/></svg></span>
+            <h3>Scikit-learn</h3>
+            <p>Classical ML models, pipelines and evaluation metrics.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-neural"/></svg></span>
+            <h3>TensorFlow / Keras</h3>
+            <p>Deep learning and CNN architectures for vision tasks.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-matrix"/></svg></span>
+            <h3>NumPy &amp; Pandas</h3>
+            <p>Numerical computing, data cleaning and analysis.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-eye"/></svg></span>
+            <h3>OpenCV</h3>
+            <p>Image processing and real-time computer vision.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-sparkles"/></svg></span>
+            <h3>LLMs &amp; RAG</h3>
+            <p>Retrieval-augmented generation for grounded, faithful answers.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-link"/></svg></span>
+            <h3>LangChain &amp; Agents</h3>
+            <p>Multi-agent orchestration, tools and vector databases.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-window"/></svg></span>
+            <h3>Streamlit</h3>
+            <p>Rapid data apps and interactive AI dashboards.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon"><svg class="icon"><use href="#i-git"/></svg></span>
+            <h3>Git &amp; GitHub</h3>
+            <p>Version control, branching and collaborative delivery.</p>
+          </article>
+        </div>
+
+        <div class="skills-foot reveal">
+          <p><svg class="icon"><use href="#i-star"/></svg> Gradient icons mark my <strong>core stack</strong> — the rest is the support crew that helps me ship end to end.</p>
+          <a href="assets/Rapolu_Ramu_Resume.pdf" download class="link-arrow">Full résumé <svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <!-- ===== Projects ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow"><i>03</i> Selected Work</span>
+          <h2 class="section-title">Projects that <em>ship</em> results.</h2>
+          <p class="section-sub">Two builds where AI meets real-world utility — measured, evaluated and designed with the end user in mind.</p>
+        </header>
+
+        <div class="projects-list">
+
+          <!-- Project 1 -->
+          <article class="project reveal">
+            <div class="project-visual" aria-hidden="true">
+              <div class="mock fb-mock">
+                <div class="mock-bar">
+                  <span class="mdot"></span><span class="mdot"></span><span class="mdot"></span>
+                  <span class="mock-url">flowbridge.app</span>
+                  <span class="mock-live"><i></i>LIVE</span>
+                </div>
+                <div class="fb-body">
+                  <aside class="fb-side">
+                    <div class="fb-brand"><span class="fb-logo">F</span>FlowBridge</div>
+                    <div class="fb-nav">
+                      <span class="on"><svg class="icon"><use href="#i-window"/></svg>Dashboard</span>
+                      <span><svg class="icon"><use href="#i-calendar"/></svg>Study Planner</span>
+                      <span><svg class="icon"><use href="#i-check"/></svg>Tasks</span>
+                      <span><svg class="icon"><use href="#i-mail"/></svg>Emails</span>
+                      <span><svg class="icon"><use href="#i-chart"/></svg>Insights</span>
+                    </div>
+                    <div class="fb-online"><i class="pulse-dot"></i>8 agents online</div>
+                  </aside>
+                  <div class="fb-main">
+                    <div class="fb-head">
+                      <div><strong>AI Workspace</strong><span>Multi-agent · RAG enabled</span></div>
+                      <span class="fb-avatar">RR</span>
+                    </div>
+                    <div class="fb-agents">
+                      <div class="fb-agent"><svg class="icon"><use href="#i-calendar"/></svg>Study Planner</div>
+                      <div class="fb-agent"><svg class="icon"><use href="#i-check"/></svg>Task Manager</div>
+                      <div class="fb-agent"><svg class="icon"><use href="#i-mail"/></svg>Email Drafter</div>
+                      <div class="fb-agent"><svg class="icon"><use href="#i-chart"/></svg>Insight Engine</div>
+                      <div class="fb-agent"><svg class="icon"><use href="#i-pen"/></svg>Notes Summarizer</div>
+                      <div class="fb-agent"><svg class="icon"><use href="#i-clock"/></svg>Scheduler</div>
+                      <div class="fb-agent"><svg class="icon"><use href="#i-target"/></svg>Research Scout</div>
+                      <div class="fb-agent"><svg class="icon"><use href="#i-bot"/></svg>Focus Coach</div>
+                    </div>
+                    <div class="fb-flow">
+                      <span class="fb-flow-label">Automation workflow</span>
+                      <div class="fb-steps">
+                        <span class="fb-step done"><b>1</b>Capture</span>
+                        <i class="fb-conn"></i>
+                        <span class="fb-step done"><b>2</b>Retrieve</span>
+                        <i class="fb-conn"></i>
+                        <span class="fb-step live"><b>3</b>Respond</span>
+                      </div>
+                    </div>
+                    <div class="fb-answer">
+                      <div class="fb-answer-head">
+                        <span class="fb-pill">RAG Answer</span>
+                        <span class="fb-faith">Faithfulness <b>0.92</b></span>
+                      </div>
+                      <div class="fb-lines"><i></i><i></i><i></i></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-index">01</span>
+                <span class="project-kind">Major Project</span>
+              </div>
+              <h3 class="project-title">FlowBridge</h3>
+              <p class="project-tagline">Productivity Automation using Agentic AI</p>
+              <p class="project-desc">
+                A Python-based multi-agent productivity application that puts eight specialised AI agents to work on everyday tasks — study planning, task management, email drafting and insight generation — powered by LLMs, LangChain, RAG and vector databases.
+              </p>
+              <ul class="project-points">
+                <li>Designed <strong>8 intelligent agents</strong> with automated task workflows that cut manual effort in half.</li>
+                <li>Built <strong>retrieval-augmented responses</strong> grounded in vector databases for accurate, faithful answers.</li>
+              </ul>
+              <div class="metric-row">
+                <div class="metric"><strong>95%</strong><span>Task success rate</span></div>
+                <div class="metric"><strong>0.92</strong><span>Answer faithfulness</span></div>
+                <div class="metric"><strong>50%</strong><span>Less manual effort</span></div>
+              </div>
+              <div class="chip-row">
+                <span class="chip">Python</span><span class="chip">Streamlit</span><span class="chip">LLMs</span><span class="chip">LangChain</span><span class="chip">RAG</span><span class="chip">Vector DB</span><span class="chip">Agentic AI</span>
+              </div>
+              <div class="project-links">
+                <a class="link-arrow" href="https://github.com/ramrapolu007/flowbridgee" target="_blank" rel="noopener noreferrer"><svg class="icon fill"><use href="#i-github"/></svg> View source on GitHub <svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project project-reverse reveal">
+            <div class="project-visual" aria-hidden="true">
+              <div class="mock sb-mock">
+                <div class="mock-bar">
+                  <span class="mdot"></span><span class="mdot"></span><span class="mdot"></span>
+                  <span class="mock-url">smartboard · live</span>
+                  <span class="mock-rec"><i></i>REC</span>
+                </div>
+                <div class="sb-body">
+                  <div class="sb-board">
+                    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                    <span class="sb-scan"></span>
+                    <div class="sb-ink">Hello, world</div>
+                    <span class="sb-label"><svg class="icon"><use href="#i-eye"/></svg> Handwritten input</span>
+                  </div>
+                  <div class="sb-mid">
+                    <span class="sb-line"></span>
+                    <span class="sb-flow"><svg class="icon"><use href="#i-neural"/></svg> CNN recognition</span>
+                    <span class="sb-line"></span>
+                  </div>
+                  <div class="sb-out">
+                    <div class="sb-out-top">
+                      <span class="fb-pill cyan">TensorFlow / Keras · CNN</span>
+                      <span class="sb-acc">90% accuracy</span>
+                    </div>
+                    <div class="sb-text">Hello, world<span class="sb-caret"></span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-index">02</span>
+                <span class="project-kind">Mini Project</span>
+              </div>
+              <h3 class="project-title">Virtual Handwriting Recognition Smart Board</h3>
+              <p class="project-tagline">From pen strokes to digital text, in real time</p>
+              <p class="project-desc">
+                A real-time handwriting recognition application built with Python, OpenCV and a CNN model trained with TensorFlow / Keras — it reads handwritten input from a smart board and converts it into clean, editable digital text.
+              </p>
+              <ul class="project-points">
+                <li>Engineered a <strong>real-time vision pipeline</strong> that captures and recognises handwritten input as it is written.</li>
+                <li>Digitised classroom notes <strong>60% faster</strong>, making them easier to store, search and share.</li>
+              </ul>
+              <div class="metric-row metric-row-2">
+                <div class="metric"><strong>90%</strong><span>Recognition accuracy</span></div>
+                <div class="metric"><strong>60%</strong><span>Faster note digitisation</span></div>
+              </div>
+              <div class="chip-row">
+                <span class="chip">Python</span><span class="chip">OpenCV</span><span class="chip">CNN</span><span class="chip">TensorFlow / Keras</span><span class="chip">Computer Vision</span><span class="chip">Real-time Inference</span>
+              </div>
+              <div class="project-links">
+                <a class="link-arrow" href="https://github.com/ramrapolu007" target="_blank" rel="noopener noreferrer"><svg class="icon fill"><use href="#i-github"/></svg> More on GitHub <svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+    <!-- ===== Journey: Experience, Education, Certifications ===== -->
+    <section class="section section-alt" id="journey">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow"><i>04</i> Experience &amp; Education</span>
+          <h2 class="section-title">The road <em>so far.</em></h2>
+          <p class="section-sub">Internships, hands-on training and a strong academic foundation in artificial intelligence and machine learning.</p>
+        </header>
+
+        <div class="journey-grid">
+
+          <div class="journey-col">
+            <h3 class="col-title reveal"><span class="col-ico"><svg class="icon"><use href="#i-briefcase"/></svg></span> Experience &amp; Training</h3>
+
+            <div class="timeline" data-stagger="100">
+              <article class="timeline-item reveal">
+                <div class="timeline-top">
+                  <span class="timeline-date"><svg class="icon"><use href="#i-calendar"/></svg> Jun 2024 — Aug 2024</span>
+                  <span class="timeline-badge">Internship</span>
+                </div>
+                <h4>AI-ML Intern</h4>
+                <p class="timeline-org">AICTE Eduskills Virtual Internship</p>
+                <p class="timeline-text">Developed machine learning models using Python, Scikit-learn and Pandas, gaining practical experience in data preprocessing and model evaluation — with a reported model accuracy of 85%.</p>
+                <div class="chip-row small">
+                  <span class="chip">Python</span><span class="chip">Scikit-learn</span><span class="chip">Pandas</span><span class="chip">Model Evaluation</span>
+                </div>
+              </article>
+
+              <article class="timeline-item reveal">
+                <div class="timeline-top">
+                  <span class="timeline-date"><svg class="icon"><use href="#i-calendar"/></svg> May 2023 — Jun 2023</span>
+                  <span class="timeline-badge">Internship</span>
+                </div>
+                <h4>Digital Tools Intern</h4>
+                <p class="timeline-org">Shree Chandraprabhu Jain College</p>
+                <p class="timeline-text">Used digital tools and automation techniques to improve workflow efficiency, contributing to a reported 30% reduction in manual effort.</p>
+                <div class="chip-row small">
+                  <span class="chip">Automation</span><span class="chip">Digital Tools</span><span class="chip">Workflow Efficiency</span>
+                </div>
+              </article>
+
+              <article class="timeline-item reveal">
+                <div class="timeline-top">
+                  <span class="timeline-date"><svg class="icon"><use href="#i-calendar"/></svg> Apr 2023</span>
+                  <span class="timeline-badge">Workshop</span>
+                </div>
+                <h4>Python Using AI Workshop</h4>
+                <p class="timeline-org">AI for Techies</p>
+                <p class="timeline-text">Built Python-based applications with AI tools and practiced applying AI-assisted techniques to coding tasks.</p>
+                <div class="chip-row small">
+                  <span class="chip">Python</span><span class="chip">AI Tools</span><span class="chip">AI-Assisted Coding</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="journey-col">
+            <h3 class="col-title reveal"><span class="col-ico"><svg class="icon"><use href="#i-grad"/></svg></span> Education</h3>
+
+            <div class="edu-stack" data-stagger="100">
+              <article class="edu-card reveal">
+                <div class="edu-head">
+                  <span class="edu-ico"><svg class="icon"><use href="#i-grad"/></svg></span>
+                  <span class="edu-score">CGPA <strong>8.3</strong>/10</span>
+                </div>
+                <h4>B.E. — Artificial Intelligence &amp; Machine Learning</h4>
+                <p class="edu-org">Nalla Malla Reddy Engineering College</p>
+                <p class="edu-loc"><svg class="icon"><use href="#i-pin"/></svg> Narapally, Hyderabad</p>
+                <span class="edu-date"><svg class="icon"><use href="#i-calendar"/></svg> Nov 2022 — Present</span>
+              </article>
+
+              <article class="edu-card reveal">
+                <div class="edu-head">
+                  <span class="edu-ico"><svg class="icon"><use href="#i-award"/></svg></span>
+                  <span class="edu-score"><strong>83.6</strong>%</span>
+                </div>
+                <h4>Intermediate Education</h4>
+                <p class="edu-org">Sri Chaitanya Junior College</p>
+                <p class="edu-loc"><svg class="icon"><use href="#i-pin"/></svg> Board of Intermediate Education, Telangana</p>
+                <span class="edu-date"><svg class="icon"><use href="#i-calendar"/></svg> Jun 2020 — May 2022</span>
+              </article>
+            </div>
+
+            <h3 class="col-title col-title-gap reveal"><span class="col-ico"><svg class="icon"><use href="#i-award"/></svg></span> Certifications</h3>
+
+            <div class="cert-list" data-stagger="80">
+              <div class="cert-item reveal">
+                <span class="cert-ico"><svg class="icon"><use href="#i-shield"/></svg></span>
+                <div><strong>AI-ML Virtual Internship</strong><span>AICTE Eduskills / Google for Developers</span></div>
+              </div>
+              <div class="cert-item reveal">
+                <span class="cert-ico"><svg class="icon"><use href="#i-shield"/></svg></span>
+                <div><strong>Python Using AI</strong><span>AI for Techies</span></div>
+              </div>
+              <div class="cert-item reveal">
+                <span class="cert-ico"><svg class="icon"><use href="#i-shield"/></svg></span>
+                <div><strong>Digital Tools</strong><span>Shree Chandraprabhu Jain College, Minjur</span></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- ===== Contact ===== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <span class="contact-glow" aria-hidden="true"></span>
+
+          <div class="contact-copy">
+            <span class="eyebrow"><i>05</i> Contact</span>
+            <h2 class="section-title">Let's build something <em>intelligent.</em></h2>
+            <p class="contact-lead">I'm actively looking for fresher AI/ML Engineer and Python / full-stack opportunities where I can learn fast and contribute from day one. Have a role, an internship or an idea worth prototyping? My inbox is always open.</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <a class="contact-row" href="mailto:ramsunny2004@gmail.com">
+                  <span class="contact-ico"><svg class="icon"><use href="#i-mail"/></svg></span>
+                  <span class="contact-row-text"><small>Email</small><strong>ramsunny2004@gmail.com</strong></span>
+                </a>
+                <button class="copy-btn" type="button" id="copyEmail" data-email="ramsunny2004@gmail.com" aria-label="Copy email address" title="Copy email">
+                  <svg class="icon icon-copy"><use href="#i-copy"/></svg>
+                  <svg class="icon icon-done"><use href="#i-check"/></svg>
+                </button>
+              </div>
+
+              <a class="contact-row" href="tel:+917671057283">
+                <span class="contact-ico"><svg class="icon"><use href="#i-phone"/></svg></span>
+                <span class="contact-row-text"><small>Phone</small><strong>+91 76710 57283</strong></span>
+              </a>
+
+              <div class="contact-row contact-row-static">
+                <span class="contact-ico"><svg class="icon"><use href="#i-pin"/></svg></span>
+                <span class="contact-row-text"><small>Location</small><strong>Hyderabad, Telangana, India</strong></span>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a class="social-card" href="https://github.com/ramrapolu007" target="_blank" rel="noopener noreferrer" aria-label="GitHub — ramrapolu007">
+                <span class="social-card-ico"><svg class="icon fill"><use href="#i-github"/></svg></span>
+                <span class="social-card-text"><small>GitHub</small><strong>@ramrapolu007</strong></span>
+                <svg class="icon social-card-arrow"><use href="#i-arrow-up-right"/></svg>
+              </a>
+              <a class="social-card linkedin" href="https://www.linkedin.com/in/rapolu-ramu-3029b2323/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn — Rapolu Ramu">
+                <span class="social-card-ico"><svg class="icon fill"><use href="#i-linkedin"/></svg></span>
+                <span class="social-card-text"><small>LinkedIn</small><strong>Rapolu Ramu</strong></span>
+                <svg class="icon social-card-arrow"><use href="#i-arrow-up-right"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="cf-name">Your name</label>
+                <input id="cf-name" name="name" type="text" autocomplete="name" placeholder="Jane Doe" required>
+                <span class="field-error" data-error-for="cf-name"></span>
+              </div>
+              <div class="field">
+                <label for="cf-email">Your email</label>
+                <input id="cf-email" name="email" type="email" autocomplete="email" placeholder="jane@company.com" required>
+                <span class="field-error" data-error-for="cf-email"></span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="cf-subject">Subject</label>
+              <input id="cf-subject" name="subject" type="text" placeholder="Opportunity · Collaboration · Hello" required>
+              <span class="field-error" data-error-for="cf-subject"></span>
+            </div>
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" placeholder="Tell me about the role, project or idea…" required></textarea>
+              <span class="field-error" data-error-for="cf-message"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send message <svg class="icon"><use href="#i-send"/></svg></button>
+            <p class="form-note">This opens your email app with the message pre-filled — or write directly to <a href="mailto:ramsunny2004@gmail.com">ramsunny2004@gmail.com</a>.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="brand" aria-label="Rapolu Ramu — back to top">
+        <span class="brand-mark">R</span>
+        <span class="brand-text">Rapolu <em>Ramu</em></span>
+      </a>
+      <div class="footer-socials">
+        <a href="https://github.com/ramrapolu007" target="_blank" rel="noopener noreferrer" aria-label="GitHub — ramrapolu007"><svg class="icon fill"><use href="#i-github"/></svg></a>
+        <a href="https://www.linkedin.com/in/rapolu-ramu-3029b2323/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn — Rapolu Ramu"><svg class="icon fill"><use href="#i-linkedin"/></svg></a>
+        <a href="mailto:ramsunny2004@gmail.com" aria-label="Email Rapolu Ramu"><svg class="icon"><use href="#i-mail"/></svg></a>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer-copy">© <span id="year">2026</span> Rapolu Ramu. Built with care in Hyderabad.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+    <svg class="icon"><use href="#i-arrow-up"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg class="icon"><use href="#i-check"/></svg>
+    <span id="toastMsg">Copied to clipboard</span>
+  </div>
+
+  <noscript>
+    <style>
+      .reveal { opacity: 1 !important; transform: none !important; }
+      .nav-toggle { display: none !important; }
+      .preloader, .cursor-dot, .cursor-ring { display: none !important; }
+    </style>
+  </noscript>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
